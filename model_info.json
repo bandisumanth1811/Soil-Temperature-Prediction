@@ -1,0 +1,242 @@
+{
+ "regions": {
+  "ny": {
+   "name": "New York",
+   "model": "Random Forest",
+   "trained_on": "New York Site 2 (daily records, 1,096 days)",
+   "depths": [
+    0.3,
+    0.6,
+    0.9,
+    1.2
+   ],
+   "configs": {
+    "baseline": {
+     "features": [
+      "Air_Temp_C",
+      "Precipitation_mm",
+      "DOY"
+     ],
+     "typical_error": [
+      1.459766334630231,
+      1.2727245686797857,
+      1.1464279195527165,
+      0.9737152445914138
+     ],
+     "cv_combined_rmse": 1.2260876734272117,
+     "transfer_combined_rmse": 1.3305786295455986,
+     "ranges": {
+      "Air_Temp_C": [
+       -19.944,
+       28.389
+      ],
+      "Precipitation_mm": [
+       0.0,
+       69.342
+      ],
+      "DOY": [
+       1.0,
+       366.0
+      ]
+     },
+     "file": "ny_rf_baseline.joblib"
+    },
+    "7day": {
+     "features": [
+      "Air_Temp_C",
+      "Precipitation_mm",
+      "DOY",
+      "Air_Temp_7d_Mean",
+      "Precipitation_7d_Sum"
+     ],
+     "typical_error": [
+      0.9498784993540792,
+      0.8556011624063385,
+      0.8406353960100095,
+      0.8224089069970588
+     ],
+     "cv_combined_rmse": 0.8685255885665139,
+     "transfer_combined_rmse": 1.2926468094785295,
+     "ranges": {
+      "Air_Temp_C": [
+       -19.944,
+       28.389
+      ],
+      "Precipitation_mm": [
+       0.0,
+       69.342
+      ],
+      "DOY": [
+       1.0,
+       366.0
+      ],
+      "Air_Temp_7d_Mean": [
+       -11.547714285714287,
+       25.134857142857147
+      ],
+      "Precipitation_7d_Sum": [
+       0.0,
+       123.952
+      ]
+     },
+     "file": "ny_rf_7day.joblib"
+    },
+    "15day": {
+     "features": [
+      "Air_Temp_C",
+      "Precipitation_mm",
+      "DOY",
+      "Air_Temp_15d_Mean",
+      "Precipitation_15d_Sum"
+     ],
+     "typical_error": [
+      1.1783676710354671,
+      0.9199131318508186,
+      0.8125828984548078,
+      0.7402809964741667
+     ],
+     "cv_combined_rmse": 0.927779265086143,
+     "transfer_combined_rmse": 1.2920486247968312,
+     "ranges": {
+      "Air_Temp_C": [
+       -19.944,
+       28.389
+      ],
+      "Precipitation_mm": [
+       0.0,
+       69.342
+      ],
+      "DOY": [
+       1.0,
+       366.0
+      ],
+      "Air_Temp_15d_Mean": [
+       -10.270333333333333,
+       23.7258
+      ],
+      "Precipitation_15d_Sum": [
+       0.0,
+       153.416
+      ]
+     },
+     "file": "ny_rf_15day.joblib"
+    }
+   }
+  },
+  "tx": {
+   "name": "Texas",
+   "model": "Neural network (ANN)",
+   "trained_on": "Texas borehole BH1 (daily records, October 2016 \u2013 November 2019)",
+   "depths": [
+    0.9,
+    1.8
+   ],
+   "configs": {
+    "baseline": {
+     "features": [
+      "Air_Temp_C",
+      "Precipitation_mm",
+      "DOY"
+     ],
+     "typical_error": [
+      1.7378383917305,
+      1.758189866565383
+     ],
+     "cv_combined_rmse": 1.748043746973406,
+     "ranges": {
+      "Air_Temp_C": [
+       -4.888888888888889,
+       36.11111111111111
+      ],
+      "Precipitation_mm": [
+       0.0,
+       105.156
+      ],
+      "DOY": [
+       1.0,
+       366.0
+      ]
+     },
+     "file": "tx_ann_baseline.npz",
+     "epochs": 203
+    },
+    "7day": {
+     "features": [
+      "Air_Temp_C",
+      "Precipitation_mm",
+      "DOY",
+      "Air_Temp_7d_Mean",
+      "Precipitation_7d_Sum"
+     ],
+     "typical_error": [
+      1.2788170050284802,
+      1.4665320451435402
+     ],
+     "cv_combined_rmse": 1.3758795680914275,
+     "ranges": {
+      "Air_Temp_C": [
+       -4.888888888888889,
+       36.11111111111111
+      ],
+      "Precipitation_mm": [
+       0.0,
+       105.156
+      ],
+      "DOY": [
+       1.0,
+       366.0
+      ],
+      "Air_Temp_7d_Mean": [
+       0.6904761904761905,
+       35.47619047619047
+      ],
+      "Precipitation_7d_Sum": [
+       0.0,
+       129.286
+      ]
+     },
+     "file": "tx_ann_7day.npz",
+     "epochs": 148
+    },
+    "15day": {
+     "features": [
+      "Air_Temp_C",
+      "Precipitation_mm",
+      "DOY",
+      "Air_Temp_15d_Mean",
+      "Precipitation_15d_Sum"
+     ],
+     "typical_error": [
+      1.0491970612571038,
+      0.9704563839346068
+     ],
+     "cv_combined_rmse": 1.010593901245692,
+     "ranges": {
+      "Air_Temp_C": [
+       -4.888888888888889,
+       36.11111111111111
+      ],
+      "Precipitation_mm": [
+       0.0,
+       105.156
+      ],
+      "DOY": [
+       1.0,
+       366.0
+      ],
+      "Air_Temp_15d_Mean": [
+       3.088888888888889,
+       34.22592592592593
+      ],
+      "Precipitation_15d_Sum": [
+       0.0,
+       181.61
+      ]
+     },
+     "file": "tx_ann_15day.npz",
+     "epochs": 56
+    }
+   }
+  }
+ }
+}
