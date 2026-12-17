@@ -24,7 +24,7 @@ div[data-testid="stForm"] {border: none; padding: 0;}
 </style>""", unsafe_allow_html=True)
 
 COLORS = {"ny": "#185FA5", "tx": "#C05621"}
-st.markdown('<div class="hero"><h1>Soil temperature estimator</h1><p>Typical soil temperature at depth from the weather — for New York and Texas.</p></div>', unsafe_allow_html=True)
+st.markdown('<div class="hero"><h1>Soil Temperature Estimator</h1><p>Typical soil temperature at depth from the weather — for New York and Texas.</p></div>', unsafe_allow_html=True)
 tab_est, tab_about = st.tabs(["Estimate", "About the models"])
 
 with tab_est:
